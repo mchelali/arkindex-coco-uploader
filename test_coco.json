@@ -1,0 +1,50 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "width": 2000,
+      "height": 1500,
+      "file_name": "SHDGR__GR_2_K_247_48_113__0002.jpg",
+      "license": 1,
+      "date_captured": "2026-04-07"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "stamp_other",
+      "supercategory": "stamp"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 802,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [500, 400, 400, 150],
+      "area": 60000,
+      "segmentation": [
+        [
+          500, 475, 510, 430, 550, 410, 600, 400, 800, 400, 850, 410, 890, 430, 900, 475, 
+          890, 520, 850, 540, 800, 550, 600, 550, 550, 540, 510, 520, 500, 475
+        ]
+      ],
+      "texts": "DEPARTMENT OF AGRICULTURE",
+      "iscrowd": 0
+    },
+    {
+      "id": 803,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [600, 600, 200, 50],
+      "area": 10000,
+      "segmentation": [
+        [
+          600, 600, 800, 600, 800, 650, 600, 650, 600, 600
+        ]
+      ],
+      "texts": "BRISBANE",
+      "iscrowd": 0
+    }
+  ]
+}
