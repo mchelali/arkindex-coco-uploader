@@ -10,6 +10,7 @@ package-mode = false
 python = "^3.12"
 arkindex-client = "^1.2.1"
 python-dotenv = "^1.2.2"
+dotenv = "^0.9.9"
 
 
 [build-system]
